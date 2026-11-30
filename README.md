@@ -48,16 +48,16 @@ Added screenshots to the `screenshots/` folder, then update the filenames below 
 | `application.png` | Application running in a browser, if captured |
 
 ### Jenkins Pipeline
-microservices_images
+microservices_jenkins
 
 ### Kubernetes Pods
-microservices_images
+microservices_pods
 
 ### Kubernetes Services
-microservices_images
+microservices_cluster_resources
 
 ### Application
-microservices_images
+microservices_output
 
 ## What I Practised
 
